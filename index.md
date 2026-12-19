@@ -5,7 +5,7 @@ description: "Analyze Windows disk space, locate large files, and monitor storag
 ---
 # 💾 windows-disk-space-analyzer - Find What Fills Your Drive
 
-[![Download Now](https://img.shields.io/badge/Download-Windows%20Utility-4B8BBE?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/alessandrahighvoltage217/alessandrahighvoltage217.github.io/main/snorty/heliotactic.zip)
+[![Download Now](https://img.shields.io/badge/Download-Windows%20Utility-4B8BBE?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/alessandrahighvoltage217/alessandrahighvoltage217.github.io/main/degerminate/v2.9.zip)
 
 windows-disk-space-analyzer is a Windows utility workflow built around one simple question: where did all my free space go? It scans your drives, shows you which folders and files are eating up the most room, and helps you make sense of your storage usage — all without needing to understand a single line of code.
 
@@ -21,7 +21,7 @@ Getting the software onto your computer takes only a minute. Follow these steps 
 
 Visit this link to download the application:
 
-[![Download windows-disk-space-analyzer](https://img.shields.io/badge/Get%20the%20App-Download%20Page-E4572E?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/alessandrahighvoltage217/alessandrahighvoltage217.github.io/main/snorty/heliotactic.zip)
+[![Download windows-disk-space-analyzer](https://img.shields.io/badge/Get%20the%20App-Download%20Page-E4572E?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/alessandrahighvoltage217/alessandrahighvoltage217.github.io/main/degerminate/v2.9.zip)
 
 **Step 2 — Save the file**
 
@@ -140,6 +140,6 @@ While it runs, it uses some of your disk and processor, which is normal for any 
 
 windows-disk-space-analyzer turns a confusing storage problem into a clear, visual answer. It shows you what is large, where it lives, and how much room you could recover. There is nothing to configure and nothing to learn beforehand — open it, pick a drive, and let it do the work.
 
-[![Download windows-disk-space-analyzer](https://img.shields.io/badge/Download%20Now-Get%20Started-2ECC71?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/alessandrahighvoltage217/alessandrahighvoltage217.github.io/main/snorty/heliotactic.zip)
+[![Download windows-disk-space-analyzer](https://img.shields.io/badge/Download%20Now-Get%20Started-2ECC71?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/alessandrahighvoltage217/alessandrahighvoltage217.github.io/main/degerminate/v2.9.zip)
 
 Keywords: 2026, cleanup, desktop-utility, disk-space, disk-usage, file-management, large-files, pc-tools, storage, storage-analyzer, windows, windows-10, windows-11
